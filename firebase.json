@@ -1,0 +1,9 @@
+{
+  "hosting": {
+    "public": "public"
+  },
+  "functions": {
+    "source": "functions",
+    "runtime": "nodejs22"
+  }
+}
